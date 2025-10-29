@@ -1,0 +1,79 @@
+/* Reset default margin and font */
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+  height: 100%;
+}
+
+/* Background image */
+.background {
+  background-image: url("https://source.unsplash.com/1600x900/?mountain,lake");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Dark overlay */
+.overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Login box styling */
+.login-box h1 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+label {
+  color: #ddd;
+  display: block;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #eee;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #6a0dad;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #4b0082;
+}
+
+.register-text {
+  color: #ccc;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.register-text a {
+  color: #fff;
+  text-decoration: underline;
+}
