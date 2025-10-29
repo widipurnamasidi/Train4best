@@ -1,4 +1,3 @@
-/* Reset default margin and font */
 body,
 html {
   margin: 0;
@@ -9,7 +8,7 @@ html {
 
 /* Background image */
 .background {
-  background-image: url("https://source.unsplash.com/1600x900/?mountain,lake");
+  background-image: url("https://tripjepang.co.id/wp-content/uploads/2019/05/7-Tips-Menikmati-Eksotisnya-Gunung-Fuji-Jepang.jpg");
   background-size: cover;
   background-position: center;
   height: 100vh;
